@@ -11,7 +11,7 @@
 <title>Benjamin Abshire · Economics</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;500;600&display=swap">
 <style>
 /* Layout: fixed identity column on the left (name, contact, links), one scrolling column of sections on the right; stacks on phones. */
 :root {
@@ -24,7 +24,7 @@
   --accent-soft: #f6e3e1;
   --font-display: "Libre Baskerville", Baskerville, Georgia, serif;
   --font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --font-mono: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
   color-scheme: light;
 }
 * { box-sizing: border-box; }
@@ -71,7 +71,7 @@ p { margin: 0; max-width: 66ch; }
 .paper { padding: 18px 0; border-top: 1px solid var(--rule); display: flex; flex-direction: column; gap: 6px; }
 .paper:last-child { border-bottom: 1px solid var(--rule); }
 .paper-title { font-family: var(--font-display); font-size: 20px; font-weight: 500; line-height: 1.3; margin: 0; text-wrap: balance; }
-.paper-meta { font-family: var(--font-mono); font-size: 13px; color: var(--muted); }
+.paper-meta { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: 14px; color: var(--muted); }
 .paper p { font-size: 15px; color: var(--fg); }
 .paper-links { display: flex; gap: 16px; font-size: 14px; font-weight: 500; }
 
@@ -81,14 +81,14 @@ p { margin: 0; max-width: 66ch; }
 .guide-group ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.4; }
 
 .cv-row { display: grid; grid-template-columns: 10em minmax(0, 1fr); gap: 6px 20px; font-size: 15px; }
-.cv-row .when { font-family: var(--font-mono); font-size: 13px; color: var(--muted); padding-top: 2px; font-variant-numeric: tabular-nums; }
+.cv-row .when { font-family: var(--font-mono); font-size: 14px; color: var(--muted); padding-top: 2px; font-variant-numeric: tabular-nums; }
 .cv-row { row-gap: 20px; }
 .role-entry { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .role-entry p { color: var(--muted); }
 .plain-list { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 4px; }
 .paper-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px 24px; flex-wrap: wrap; }
 .paper-head .paper-title { flex: 1 1 22em; min-width: 0; }
-.paper-date { font-family: var(--font-mono); font-size: 13px; color: var(--muted); white-space: nowrap; }
+.paper-date { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: 14px; color: var(--muted); white-space: nowrap; }
 .course { font-style: italic; }
 .subtext { font-family: var(--font-display); font-style: italic; color: var(--muted); margin-top: -8px; }
 footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--rule); padding-top: 16px; }
